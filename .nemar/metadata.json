@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Dataset for \"Semantic distance differently modulates FPVS-EEG responses to words and pictures\"",
+  "description": "Raw frequency-tagging (FPVS) EEG recordings from 24 participants viewing words and pictures that differ in semantic distance from a bird reference category. Data comprise 24 BrainVision recordings at 512 Hz with 61 EEG and two EOG channels each, with acquisition interruptions retained as segment markers. Event tables document word and picture stimuli, high and low semantic distance conditions, and transformed control stimuli.",
+  "methods_description": "EEG was recorded with BrainVision at 512 Hz using 61 EEG channels and two EOG channels during fast periodic visual stimulation (FPVS) of word and picture stimuli. Recordings are discontinuous with multiple New Segment markers. No filtering, rereferencing, or frequency-domain analysis was applied in this deposit.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Angelique Volfart": {
       "orcid": "0000-0002-1720-8284"
@@ -15,6 +20,23 @@
       "orcid": "0000-0001-5907-2488"
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "fast periodic visual stimulation"
+    },
+    {
+      "term": "semantic distance"
+    },
+    {
+      "term": "words and pictures"
+    },
+    {
+      "term": "semantic processing"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17605/osf.io/bqc4x",
@@ -37,14 +59,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Dataset for \"Semantic distance differently modulates FPVS-EEG responses to words and pictures\"",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "9.67 GB (25 files)"
   ],
@@ -55,26 +74,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "Raw fast periodic visual stimulation (FPVS) EEG recordings from 24 participants viewing words and pictures that differ in semantic distance from a bird reference category. Recordings are BrainVision files at 512 Hz with 61 EEG and two EOG channels, retained with markers and event tables. The dataset accompanies a study of how semantic distance modulates neural responses to words versus pictures.",
-  "methods_description": "FPVS EEG was recorded at 512 Hz with 61 EEG channels and two EOG channels in BrainVision format. Recordings are discontinuous, with multiple New Segment markers. Conditions are word or picture stimuli at high or low semantic distance from the bird reference category, plus transformed control stimuli. No filtering, rereferencing or frequency-domain analysis was applied to the deposited data.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "fast periodic visual stimulation"
-    },
-    {
-      "term": "semantic distance"
-    },
-    {
-      "term": "words and pictures"
-    },
-    {
-      "term": "semantic processing"
-    }
-  ],
-  "source_hash": "97abc13286d067f6c50dacc2340f97ba78a513c8143f26be2aab9e1273240e76"
+  "source_hash": "c90a6cb6127681d7e73f3cff22f5d60cb7bd0869f07457261eaae88922c7a152"
 }
