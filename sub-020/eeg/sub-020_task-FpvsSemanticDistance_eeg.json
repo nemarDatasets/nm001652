@@ -1,0 +1,20 @@
+{
+  "TaskName": "FpvsSemanticDistance",
+  "TaskDescription": "Periodic bird pictures or words among low- or high-semantic-distance categories, with transformed control conditions; fixation-bar colour-change detection.",
+  "SamplingFrequency": 512,
+  "PowerLineFrequency": 50,
+  "EEGReference": "5Z",
+  "EEGGround": "left collar bone",
+  "EEGChannelCount": 61,
+  "EOGChannelCount": 2,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "RecordingType": "discontinuous",
+  "RecordingDuration": 3051.322265625,
+  "SoftwareFilters": "n/a",
+  "Manufacturer": "ANT Neuro",
+  "ManufacturersModelName": "eego mylab",
+  "EEGPlacementScheme": "Custom equidistant 63 channel montage"
+}

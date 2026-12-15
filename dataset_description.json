@@ -1,0 +1,23 @@
+{
+  "Name": "Dataset for \"Semantic distance differently modulates FPVS-EEG responses to words and pictures\"",
+  "BIDSVersion": "1.10.1",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Angelique Volfart",
+    "Aliette LOCHY",
+    "Bruno Rossion",
+    "Matt Lambon Ralph"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.17605/osf.io/bqc4x",
+      "URL": "https://doi.org/10.17605/osf.io/bqc4x",
+      "Version": "OSF file versions captured 2026-12-15"
+    }
+  ],
+  "EthicsApprovals": [
+    "The study was approved by Queensland University of Technology Human Research Ethics Committee (LR 2023-5352-15049)."
+  ],
+  "Version": "1.0.0"
+}

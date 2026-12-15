@@ -1,0 +1,58 @@
+{
+  "onset": {
+    "Description": "Time at which a start trigger was sent, signaling the start of a new sequence of stimuli",
+    "Units": "second"
+  },
+  "duration": {
+    "Description": "Duration from the source semantic table where matched, otherwise source marker length divided by 512 Hz",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Type of visual stimulation sequence",
+    "Levels": {
+      "WordHD": "Word stimuli from the bird category are presented periodically among word stimuli from high distance semantic categories (e.g., vehicles, kitchen utensils)",
+      "WordLD": "Word stimuli from the bird category are presented periodically among word stimuli from low distance semantic categories (e.g., other animal categories)",
+      "WordCtrlHD": "Reversed word stimuli from the bird category are presented periodically among reversed word stimuli from high distance semantic categories (e.g., vehicles, kitchen utensils)",
+      "WordCtrlLD": "Reversed word stimuli from the bird category are presented periodically among reversed word stimuli from low distance semantic categories (e.g., other animal categories)",
+      "PicHD": "Picture stimuli from the bird category are presented periodically among picture stimuli from high distance semantic categories (e.g., vehicles, kitchen utensils)",
+      "PicLD": "Picture stimuli from the bird category are presented periodically among picture stimuli from low distance semantic categories (e.g., other animal categories)",
+      "PicCtrlHD": "Distorted picture stimuli from the bird category are presented periodically among distorted picture stimuli from high distance semantic categories (e.g., vehicles, kitchen utensils)",
+      "PicCtrlLD": "Distorted picture stimuli from the bird category are presented periodically among distorted picture stimuli from low distance semantic categories (e.g., other animal categories)",
+      "s30": "Original source marker; specific meaning not documented in the deposited condition key",
+      "s17": "Original source marker; specific meaning not documented in the deposited condition key",
+      "s4": "Original source marker; specific meaning not documented in the deposited condition key",
+      "s5": "Original source marker; specific meaning not documented in the deposited condition key",
+      "s100": "Original source marker; specific meaning not documented in the deposited condition key",
+      "s8": "Original source marker; specific meaning not documented in the deposited condition key",
+      "s9": "Original source marker; specific meaning not documented in the deposited condition key",
+      "s32": "Original source marker; specific meaning not documented in the deposited condition key",
+      "s31": "Original source marker; specific meaning not documented in the deposited condition key",
+      "s21": "Original source marker; specific meaning not documented in the deposited condition key",
+      "s20": "Original source marker; specific meaning not documented in the deposited condition key",
+      "s16": "Original source marker; specific meaning not documented in the deposited condition key",
+      "s15": "Original source marker; specific meaning not documented in the deposited condition key",
+      "s24": "Original source marker; specific meaning not documented in the deposited condition key",
+      "s22": "Original source marker; specific meaning not documented in the deposited condition key",
+      "s23": "Original source marker; specific meaning not documented in the deposited condition key",
+      "s14": "Original source marker; specific meaning not documented in the deposited condition key",
+      "Impedance": "Original source marker; specific meaning not documented in the deposited condition key",
+      "s255": "Original source marker; specific meaning not documented in the deposited condition key",
+      "s26": "Original source marker; specific meaning not documented in the deposited condition key"
+    }
+  },
+  "value": {
+    "Description": "Original BrainVision marker description; n/a for a source semantic-table event without a matching marker"
+  },
+  "sample": {
+    "Description": "Zero-based source sample"
+  },
+  "marker_type": {
+    "Description": "Original marker category; semantic_event_table identifies an unmatched source condition event"
+  },
+  "marker_duration_samples": {
+    "Description": "Original marker length in samples"
+  },
+  "marker_channel": {
+    "Description": "Original BrainVision marker channel field; 0 denotes all channels"
+  }
+}
