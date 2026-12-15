@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001652-blue)](https://doi.org/10.82901/nemar.nm001652)
+
 # Dataset for "Semantic distance differently modulates FPVS-EEG responses to words and pictures"
 
 Raw FPVS EEG from all 24 participants deposited in the OSF semantic-distance dataset; 24 BrainVision recordings with acquisition interruptions with 61 EEG and two EOG channels each.
